@@ -3,32 +3,53 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Моє домашнє завдання — Футбол</title>
+  <title>Секція боксу та ОФП «Ринг»</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Тема сайту: Світ футболу</h1>
-  <p>Для кого створюється сайт: для школярів, молоді та вболівальників футболу.</p>
+  <header class="header">
+    <div class="logo">Р</div>
+    <div>
+      <h1>Секція боксу та ОФП «Ринг»</h1>
+      <p class="slogan">Дисципліна, темп і контроль у кожному раунді</p>
+    </div>
+  </header>
 
-  <h2>1. Розділи сайту</h2>
-  <ul>
-    <li>Головна</li>
-    <li>Турніри та таблиці</li>
-    <li>Топ-гравці та легенди</li>
-    <li>Новини футболу</li>
-  </ul>
+  <nav class="menu">
+    <ul>
+      <li><a href="#" class="active">Головна</a></li>
+      <li><a href="#about">Тренування</a></li>
+      <li><a href="#cards">Розклад</a></li>
+      <li><a href="#contacts">Контакти</a></li>
+    </ul>
+  </nav>
 
-  <h2>2. Сайти для натхнення</h2>
-  <ul>
-    <li>uefa.com</li>
-    <li>transfermarkt.com</li>
-    <li>ua.tribuna.com</li>
-  </ul>
+  <main class="content">
+    <section class="hero" id="about">
+      <h2>Ласкаво просимо до секції «Ринг»</h2>
+      <p>Практичні тренування з боксу та загальної фізичної підготовки для початківців і тих, хто хоче підтягнути витривалість. Працюємо над технікою пересувань, захистом і таймінгом без зайвої метушні.</p>
+      <a href="#cards" class="btn">Переглянути напрями</a>
+    </section>
 
-  <h2>3. 3 тренди для проєкту</h2>
-  <ul>
-    <li>Темна тема (Dark Mode)</li>
-    <li>Картковий дизайн (Bento-сітка)</li>
-    <li>Велика контрастна типографіка</li>
-  </ul>
+    <section class="cards" id="cards">
+      <article class="card">
+        <h3>Базовий бокс</h3>
+        <p>Постановка стійки, правильний джеб, базові комбінації та базова робота корпусом у парах.</p>
+      </article>
+      <article class="card">
+        <h3>Робота на лапах і корпус</h3>
+        <p>Серійність, перемикання поверхів і контратаки з акцентом на баланс та таймінг.</p>
+      </article>
+      <article class="card">
+        <h3>Фізична підготовка</h3>
+        <p>Швидкісно-силові кола, інтервальна витривалість і зміцнення м'язів кора.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer" id="contacts">
+    <p>&copy; 2026 Мачула Дмитро, 11 клас</p>
+    <p>Контакт: @dddimaaa або dimamacula02@gmail.com</p>
+  </footer>
 </body>
 </html>
